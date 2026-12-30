@@ -1,0 +1,6 @@
+sources/
+wenyan.db
+wenyan.db-wal
+wenyan.db-shm
+WenyanDict.exe
+wenyan_history.md

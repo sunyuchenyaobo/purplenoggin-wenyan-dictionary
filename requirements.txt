@@ -1,0 +1,3 @@
+readmdict>=1.2
+opencc-python-reimplemented>=0.1.7
+pyzipper>=0.3.6
